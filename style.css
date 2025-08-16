@@ -1,0 +1,223 @@
+/* Reset and base styles */
+*.description-text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: #333;
+  max-width: 750px;
+  margin-top: 40px;
+}
+.description-text h2 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+/* Sidebar styles */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background-color: #111;
+  color: white;
+  padding-top: 20px;
+  transition: transform 0.3s ease;
+  z-index: 1100;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateX(0); /* Visible by default on desktop */
+}
+.sidebar.open {
+  transform: translateX(0); /* Show when open (mobile) */
+}
+.sidebar.closed {
+  transform: translateX(-100%);
+}
+.sidebar-logo img {
+  width: 140px;
+  margin-bottom: 30px;
+  user-select: none;
+}
+.sidebar-links {
+  list-style: none;
+  width: 100%;
+  padding-left: 0;
+}
+.sidebar-links li {
+  width: 100%;
+}
+.sidebar-links a {
+  display: flex;
+  align-items: center;
+  padding: 16px 30px;
+  color: white;
+  text-decoration: none;
+  font-size: 1.25rem;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+.sidebar-links a i {
+  font-size: 1.8rem;
+  margin-right: 18px;
+  min-width: 25px;
+  text-align: center;
+}
+.sidebar-links a:hover,
+.sidebar-links a:focus {
+  background-color: #222;
+  outline: none;
+}
+
+/* Overlay for mobile */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: rgba(0,0,0,0.4);
+  z-index: 1050;
+  display: none;
+}
+.overlay.active {
+  display: block;
+}
+
+/* Main content */
+.main-content {
+  margin-left: 260px;
+  padding-top: 60px; /* more breathing room */
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-bottom: 40px;
+  transition: margin-left 0.3s ease;
+  min-height: 100vh;
+}
+
+/* Topbar */
+.topbar {
+  background-color: #111;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 260px;
+  height: 48px;
+  width: calc(100% - 260px);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  z-index: 1200;
+  border-bottom: 1px solid #222;
+  box-sizing: border-box;
+  user-select: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+  justify-content: space-between;
+}
+
+/* Wrapper to push content right and leave sidebar space */
+.topbar-content {
+  margin-left: 260px;
+  width: 100%;
+  text-align: right;
+  padding: 12px 40px;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* Topbar nav styles */
+.topbar-nav a {
+  color: white;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+}
+.topbar-nav {
+  margin-left: auto;
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+.topbar-nav a i {
+  margin-right: 8px;
+  font-size: 1.3rem;
+}
+.topbar-nav a:hover,
+.topbar-nav a:focus {
+  color: #ddd;
+  outline: none;
+}
+
+/* Toggle button */
+.toggle-btn {
+  display: block;
+  color: red;
+  font-size: 1.8rem;
+  margin-right: 20px;
+  z-index: 1300;
+}
+
+
+/* Content area */
+.content-area {
+  margin-top: 20px;
+}
+.content-area h1 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+
+/* Dashboard banner section */
+.dashboard-banner-section {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  margin: 40px auto 40px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.dashboard-banner {
+  width: 100%;
+  max-width: 1000px;
+  height: auto; /* Let it grow naturally */
+  object-fit: unset; /* Don't crop */
+  border-radius: 10px;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+    position: fixed;
+  }
+  .sidebar.open {
+    transform: translateX(0);
+  }
+  .main-content {
+    margin-left: 0;
+    padding: 20px;
+  }
+  .topbar {
+    left: 0;
+    width: 100%;
+  }
+  .topbar-content {
+    margin-left: 0;
+    padding-left: 20px;
+    text-align: left;
+  }
+  .topbar-nav {
+    display: flex;
+  }
+  .toggle-btn {
+    display: block;
+  }
+}

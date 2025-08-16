@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Business Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-logo">
+      <img src="logo.png" alt="Logo" />
+    </div>
+    <ul class="sidebar-links">
+      <li><a href="dashboard.html"><i class="fas fa-chart-line"></i><span>Dashboard</span></a></li>
+      <li><a href="clients.html"><i class="fas fa-user-friends"></i><span>Clients</span></a></li>
+      <li><a href="projects.html"><i class="fas fa-briefcase"></i><span>Projects</span></a></li>
+      <li><a href="settings.html"><i class="fas fa-cog"></i><span>Settings</span></a></li>
+      <li><a href="logout.html"><i class="fas fa-sign-out-alt"></i><span>Logout</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Main content -->
+  <div class="main-content">
+    <header class="topbar">
+      <div class="topbar-content">
+        <nav class="topbar-nav">
+          <a href="home.html" class="home-link"><i class="fas fa-home"></i> Home</a>
+        </nav>
+      </div>
+
+      <!-- Toggle Button for Mobile -->
+      <button id="toggleBtn" class="toggle-btn" aria-label="Toggle sidebar">
+        <i class="fas fa-bars"></i>
+      </button>
+    </header>
+
+    <section class="content-area">
+      <h1>Welcome to Nayaar</h1>
+      <p>Nayaar is a forward-thinking marketing agency that helps businesses grow through data-driven strategies, creative branding, and digital innovation. Specializing in digital marketing, brand identity, content creation, and social media campaigns, Nayaar partners with clients to elevate their presence, engage target audiences, and drive measurable results. With a focus on storytelling and modern marketing tools, Nayaar transforms brands into market leaders.</p>
+    </section>
+
+    <section class="dashboard-banner-section">
+      <img src="OFFER.png" alt="Dashboard Banner" class="dashboard-banner" />
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
